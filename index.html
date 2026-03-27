@@ -1,0 +1,1661 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sensen Solar — Photovoltaik Aachen | PV-Anlage, Stromspeicher & Wallbox</title>
+    <meta name="description" content="Sensen Solar — Ihr Photovoltaik-Partner in Aachen. Schlüsselfertige PV-Anlagen, Stromspeicher & Wallbox. Bis zu 70% Stromkosten sparen. Kostenlose Beratung.">
+    <meta name="keywords" content="Photovoltaik Aachen, Solaranlage Aachen, PV-Anlage, Stromspeicher, Wallbox, Sensen Solar">
+    <meta property="og:title" content="Sensen Solar — Photovoltaik aus Aachen">
+    <meta property="og:description" content="Schlüsselfertige Solaranlagen. Bis zu 70% Stromkosten sparen. Kostenlose Beratung vor Ort.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.sensen-solar.de">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='8' fill='%23E8A020'/%3E%3Cg stroke='%23E8A020' stroke-width='2.5' stroke-linecap='round'%3E%3Cline x1='16' y1='1' x2='16' y2='6'/%3E%3Cline x1='16' y1='26' x2='16' y2='31'/%3E%3Cline x1='1' y1='16' x2='6' y2='16'/%3E%3Cline x1='26' y1='16' x2='31' y2='16'/%3E%3Cline x1='5.4' y1='5.4' x2='9' y2='9'/%3E%3Cline x1='23' y1='23' x2='26.6' y2='26.6'/%3E%3Cline x1='5.4' y1='26.6' x2='9' y2='23'/%3E%3Cline x1='23' y1='9' x2='26.6' y2='5.4'/%3E%3C/g%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Google Ads gtag — PLATZHALTER -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXXX"></script> -->
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Sensen Solar",
+        "image": "https://www.sensen-solar.de/logo.png",
+        "url": "https://www.sensen-solar.de",
+        "telephone": "+4924195786779",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Schurzelter Mühle 85",
+            "addressLocality": "Aachen",
+            "postalCode": "52074",
+            "addressCountry": "DE"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 50.7753,
+            "longitude": 6.0839
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+            "opens": "08:00",
+            "closes": "17:00"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "100"
+        },
+        "areaServed": {
+            "@type": "GeoCircle",
+            "geoMidpoint": { "@type": "GeoCoordinates", "latitude": 50.7753, "longitude": 6.0839 },
+            "geoRadius": "50000"
+        },
+        "priceRange": "€€€",
+        "description": "Schlüsselfertige Photovoltaikanlagen, Stromspeicher und Wallbox in Aachen. Planung, Montage, Wartung — alles aus einer Hand."
+    }
+    </script>
+
+    <style>
+        /* === CSS CUSTOM PROPERTIES === */
+        :root {
+            --green: #2D7A3A;
+            --green-dark: #1E5C2A;
+            --green-light: #3A9E4C;
+            --gold: #E8A020;
+            --gold-light: #F5C04A;
+            --gold-soft: rgba(232, 160, 32, .08);
+            --bg: #FAFAF8;
+            --bg-warm: #F5F2ED;
+            --surface: #FFFFFF;
+            --surface-alt: #F0EDE8;
+            --border: #E5E0D8;
+            --border-light: rgba(0,0,0,.06);
+            --text: #1A1A1A;
+            --text-muted: #5A5A52;
+            --text-dim: #8A8A80;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,.04);
+            --shadow-md: 0 4px 20px rgba(0,0,0,.06);
+            --shadow-lg: 0 12px 40px rgba(0,0,0,.08);
+            --radius: 14px;
+            --radius-lg: 20px;
+            --max-w: 1120px;
+            --font-h: 'Bitter', Georgia, serif;
+            --font-b: 'Work Sans', system-ui, sans-serif;
+        }
+
+        /* === RESET === */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+        body {
+            font-family: var(--font-b);
+            font-weight: 300;
+            font-size: 15.5px;
+            line-height: 1.7;
+            color: var(--text);
+            background: var(--bg);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        img { max-width: 100%; display: block; }
+        a { color: var(--green); text-decoration: none; transition: color .2s; }
+        a:hover { color: var(--green-dark); }
+
+        /* === HEADLINE SAFETY === */
+        h1, h2, h3, h4, h5, h6,
+        .hero-title, .section-title, .headline,
+        [class*="title"], [class*="heading"] {
+            word-spacing: normal !important;
+            white-space: normal;
+            overflow-wrap: break-word;
+            text-rendering: optimizeLegibility;
+            font-family: var(--font-h);
+        }
+        h1 span, h2 span, h3 span,
+        .hero-title span, .section-title span { display: inline; word-spacing: normal; }
+        .word-reveal span { display: inline-block; margin-right: 0.25em; }
+        .word-reveal span:last-child { margin-right: 0; }
+
+        /* === TYPOGRAPHY === */
+        h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 700; line-height: 1.12; letter-spacing: -0.01em; color: var(--text); }
+        h2 { font-size: clamp(26px, 3.5vw, 40px); font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
+        h3 { font-size: clamp(20px, 2.5vw, 26px); font-weight: 600; line-height: 1.25; }
+        .label {
+            font-family: var(--font-b);
+            font-size: 11px; font-weight: 600;
+            letter-spacing: 0.16em; text-transform: uppercase;
+            color: var(--green);
+        }
+        .sub { font-size: 17px; color: var(--text-muted); line-height: 1.65; font-weight: 300; max-width: 560px; }
+
+        /* === LAYOUT === */
+        .wrap { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+        section { padding: 100px 0; }
+
+        /* === SCROLL PROGRESS === */
+        .scroll-progress {
+            position: fixed; top: 0; left: 0; height: 3px; z-index: 9999;
+            background: linear-gradient(90deg, var(--green), var(--gold));
+            width: 0%; transition: width .1s linear;
+        }
+
+        /* === HEADER === */
+        header {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            background: rgba(250, 250, 248, .92);
+            backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border-light);
+            transition: box-shadow .3s;
+        }
+        header.scrolled { box-shadow: var(--shadow-sm); }
+        .header-inner {
+            max-width: var(--max-w); margin: 0 auto; padding: 0 24px;
+            display: flex; align-items: center; justify-content: space-between;
+            height: 72px;
+        }
+        .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+        .logo svg { width: 38px; height: 38px; flex-shrink: 0; }
+        .logo-text { display: flex; flex-direction: column; }
+        .logo-name {
+            font-family: var(--font-h); font-size: 18px; font-weight: 700;
+            color: var(--text); letter-spacing: 0.01em; line-height: 1.1;
+        }
+        .logo-name span { color: var(--gold); }
+        .logo-tagline { font-size: 9.5px; color: var(--text-dim); font-weight: 400; letter-spacing: 0.04em; }
+        nav { display: flex; align-items: center; gap: 28px; }
+        nav a {
+            font-size: 14px; font-weight: 500; color: var(--text-muted);
+            transition: color .2s; letter-spacing: 0.01em;
+        }
+        nav a:hover { color: var(--green); }
+        .nav-cta {
+            background: var(--green); color: #fff !important; padding: 10px 22px;
+            border-radius: 100px; font-weight: 600; font-size: 13.5px;
+            transition: all .25s; letter-spacing: 0.02em;
+        }
+        .nav-cta:hover { background: var(--green-dark); transform: translateY(-1px); box-shadow: 0 4px 16px rgba(45,122,58,.25); }
+        .menu-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+        .menu-toggle span { display: block; width: 22px; height: 2px; background: var(--text); margin: 5px 0; transition: .3s; border-radius: 2px; }
+
+        /* === BUTTONS === */
+        .btn {
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 14px 32px; border-radius: 100px;
+            font-family: var(--font-b); font-weight: 600; font-size: 15px;
+            cursor: pointer; transition: all .25s; border: none; text-decoration: none;
+            letter-spacing: 0.01em;
+        }
+        .btn-primary {
+            background: var(--green); color: #fff;
+            box-shadow: 0 2px 12px rgba(45,122,58,.2);
+        }
+        .btn-primary:hover {
+            background: var(--green-dark); color: #fff;
+            transform: translateY(-2px); box-shadow: 0 6px 24px rgba(45,122,58,.3);
+        }
+        .btn-secondary {
+            background: transparent; color: var(--green);
+            border: 1.5px solid var(--green);
+        }
+        .btn-secondary:hover {
+            background: var(--green); color: #fff;
+            transform: translateY(-2px);
+        }
+        .btn-gold {
+            background: var(--gold); color: #fff;
+            box-shadow: 0 2px 12px rgba(232,160,32,.25);
+        }
+        .btn-gold:hover {
+            background: #D4900A; color: #fff;
+            transform: translateY(-2px); box-shadow: 0 6px 24px rgba(232,160,32,.35);
+        }
+
+        /* === SUNRAY DECORATION === */
+        .sunray {
+            position: absolute; width: 200px; height: 2px;
+            background: linear-gradient(90deg, transparent, var(--gold-light), transparent);
+            opacity: .25; pointer-events: none;
+        }
+
+        /* === HERO === */
+        #hero {
+            padding: 140px 0 80px; position: relative; overflow: hidden;
+            background: linear-gradient(170deg, var(--bg) 0%, var(--bg-warm) 50%, rgba(232,160,32,.04) 100%);
+        }
+        #hero::before {
+            content: ''; position: absolute; top: -100px; right: -200px;
+            width: 600px; height: 600px; border-radius: 50%;
+            background: radial-gradient(circle, rgba(232,160,32,.08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        .hero-grid {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+        }
+        .hero-content { position: relative; z-index: 2; }
+        .hero-badge {
+            display: inline-flex; align-items: center; gap: 8px;
+            background: var(--gold-soft); border: 1px solid rgba(232,160,32,.15);
+            padding: 6px 16px; border-radius: 100px; margin-bottom: 24px;
+            font-size: 12.5px; font-weight: 600; color: #9A6B0A;
+        }
+        .hero-badge i { width: 16px; height: 16px; }
+        .hero-title { margin-bottom: 20px; }
+        .hero-title .accent { color: var(--green); }
+        .hero-sub {
+            font-size: 17.5px; color: var(--text-muted); line-height: 1.7;
+            margin-bottom: 32px; max-width: 480px; font-weight: 300;
+        }
+        .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 40px; }
+        .hero-trust {
+            display: flex; gap: 28px; flex-wrap: wrap;
+        }
+        .trust-item {
+            display: flex; align-items: center; gap: 8px;
+            font-size: 13px; color: var(--text-dim); font-weight: 400;
+        }
+        .trust-item i { color: var(--green); width: 16px; height: 16px; }
+        .hero-visual { position: relative; z-index: 1; }
+        .hero-img-wrap {
+            position: relative; border-radius: var(--radius-lg);
+            overflow: hidden; aspect-ratio: 4/3;
+            box-shadow: var(--shadow-lg);
+        }
+        .hero-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+        .hero-float-card {
+            position: absolute; bottom: -20px; left: -30px;
+            background: var(--surface); border-radius: var(--radius);
+            padding: 16px 20px; box-shadow: var(--shadow-lg);
+            display: flex; align-items: center; gap: 14px;
+            border: 1px solid var(--border-light);
+        }
+        .float-icon {
+            width: 44px; height: 44px; border-radius: 10px;
+            background: rgba(45,122,58,.08); display: flex;
+            align-items: center; justify-content: center;
+        }
+        .float-icon i { color: var(--green); width: 22px; height: 22px; }
+        .float-label { font-size: 11px; color: var(--text-dim); font-weight: 500; }
+        .float-value { font-family: var(--font-h); font-size: 20px; font-weight: 700; color: var(--text); }
+
+        /* === COUNTER BAND === */
+        .counter-band {
+            padding: 48px 0; background: var(--green);
+            position: relative; overflow: hidden;
+        }
+        .counter-band::before {
+            content: ''; position: absolute; inset: 0;
+            background: repeating-linear-gradient(90deg, transparent, transparent 120px, rgba(255,255,255,.03) 120px, rgba(255,255,255,.03) 121px);
+        }
+        .counter-grid {
+            display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+            text-align: center; position: relative; z-index: 1;
+        }
+        .counter-item { color: #fff; }
+        .counter-num {
+            font-family: var(--font-h); font-size: clamp(32px, 4vw, 48px);
+            font-weight: 700; line-height: 1;
+        }
+        .counter-suffix { font-size: clamp(20px, 2.5vw, 28px); font-weight: 400; opacity: .7; }
+        .counter-label { font-size: 13px; opacity: .7; margin-top: 6px; font-weight: 400; }
+
+        /* === PROBLEM SECTION === */
+        #problem { background: var(--bg-warm); position: relative; }
+        .problem-grid {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+        }
+        .problem-visual {
+            position: relative; padding: 40px;
+        }
+        .meter-card {
+            background: var(--surface); border-radius: var(--radius-lg);
+            padding: 32px; box-shadow: var(--shadow-md);
+            border: 1px solid var(--border);
+        }
+        .meter-bar-wrap {
+            height: 12px; background: #EEEAE4; border-radius: 100px;
+            margin: 16px 0 8px; overflow: hidden;
+        }
+        .meter-bar {
+            height: 100%; border-radius: 100px;
+            background: linear-gradient(90deg, var(--gold), #E05A3A);
+            width: 0%; transition: width 1.5s cubic-bezier(.4,0,.2,1);
+        }
+        .meter-labels { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-dim); }
+        .problem-list { list-style: none; margin-top: 28px; }
+        .problem-list li {
+            display: flex; gap: 14px; align-items: flex-start;
+            padding: 14px 0; border-bottom: 1px solid var(--border-light);
+            font-size: 15px; color: var(--text-muted);
+        }
+        .problem-list li:last-child { border: none; }
+        .problem-list .icon-wrap {
+            width: 32px; height: 32px; border-radius: 8px;
+            background: rgba(224,90,58,.08); display: flex;
+            align-items: center; justify-content: center; flex-shrink: 0;
+        }
+        .problem-list .icon-wrap i { color: #E05A3A; width: 16px; height: 16px; }
+
+        /* === LEISTUNGEN === */
+        #leistungen { background: var(--bg); }
+        .section-header { text-align: center; max-width: 640px; margin: 0 auto 56px; }
+        .section-header .sub { margin: 12px auto 0; }
+
+        .leistung-tabs {
+            display: flex; justify-content: center; gap: 8px;
+            margin-bottom: 48px; flex-wrap: wrap;
+        }
+        .tab-btn {
+            padding: 10px 22px; border-radius: 100px;
+            background: var(--surface); border: 1px solid var(--border);
+            font-family: var(--font-b); font-size: 14px; font-weight: 500;
+            color: var(--text-muted); cursor: pointer; transition: all .25s;
+        }
+        .tab-btn:hover { border-color: var(--green); color: var(--green); }
+        .tab-btn.active {
+            background: var(--green); color: #fff; border-color: var(--green);
+        }
+        .tab-content { display: none; animation: fadeUp .4s ease; }
+        .tab-content.active { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+        .tab-text h3 { margin-bottom: 16px; }
+        .tab-text p { color: var(--text-muted); margin-bottom: 20px; }
+        .tab-features { list-style: none; }
+        .tab-features li {
+            display: flex; gap: 10px; align-items: center;
+            padding: 8px 0; font-size: 14.5px; color: var(--text);
+        }
+        .tab-features li i { color: var(--green); width: 18px; height: 18px; flex-shrink: 0; }
+        .tab-img { border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 4/3; }
+        .tab-img img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* === RECHNER (SIGNATURE FEATURE) === */
+        #rechner {
+            background: linear-gradient(180deg, var(--bg-warm) 0%, var(--bg) 100%);
+            position: relative;
+        }
+        .rechner-card {
+            background: var(--surface); border-radius: var(--radius-lg);
+            padding: 48px; box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border); max-width: 800px;
+            margin: 0 auto; position: relative; overflow: hidden;
+        }
+        .rechner-card::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+            background: linear-gradient(90deg, var(--green), var(--gold));
+        }
+        .rechner-row { margin-bottom: 32px; }
+        .rechner-label {
+            display: flex; justify-content: space-between; align-items: baseline;
+            margin-bottom: 12px;
+        }
+        .rechner-label span:first-child { font-weight: 500; font-size: 15px; }
+        .rechner-label .value {
+            font-family: var(--font-h); font-weight: 700; font-size: 20px;
+            color: var(--green);
+        }
+        input[type="range"] {
+            -webkit-appearance: none; width: 100%; height: 8px;
+            border-radius: 100px; background: #E8E4DE;
+            outline: none; cursor: pointer;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none; width: 24px; height: 24px;
+            border-radius: 50%; background: var(--green);
+            box-shadow: 0 2px 8px rgba(45,122,58,.3); cursor: grab;
+        }
+        input[type="range"]::-moz-range-thumb {
+            width: 24px; height: 24px; border-radius: 50%; background: var(--green);
+            border: none; box-shadow: 0 2px 8px rgba(45,122,58,.3); cursor: grab;
+        }
+        .rechner-result {
+            background: rgba(45,122,58,.04); border: 1px solid rgba(45,122,58,.12);
+            border-radius: var(--radius); padding: 28px; text-align: center;
+            margin-top: 8px;
+        }
+        .result-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 20px; }
+        .result-item {}
+        .result-num {
+            font-family: var(--font-h); font-size: clamp(24px, 3vw, 32px);
+            font-weight: 700; color: var(--green); line-height: 1;
+        }
+        .result-unit { font-size: 14px; color: var(--green); font-weight: 400; }
+        .result-label { font-size: 12.5px; color: var(--text-dim); margin-top: 4px; }
+        .rechner-note { font-size: 12px; color: var(--text-dim); text-align: center; margin-top: 16px; }
+
+        /* === REFERENZEN === */
+        #referenzen { background: var(--bg); }
+        .ref-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .ref-card {
+            background: var(--surface); border-radius: var(--radius);
+            overflow: hidden; border: 1px solid var(--border-light);
+            transition: all .3s; cursor: default;
+        }
+        .ref-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: rgba(45,122,58,.15); }
+        .ref-img { aspect-ratio: 16/10; overflow: hidden; background: var(--surface-alt); position: relative; }
+        .ref-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+        .ref-card:hover .ref-img img { transform: scale(1.04); }
+        .ref-badge {
+            position: absolute; bottom: 10px; left: 10px;
+            background: var(--green); color: #fff;
+            padding: 4px 12px; border-radius: 100px;
+            font-size: 12px; font-weight: 600;
+        }
+        .ref-body { padding: 18px; }
+        .ref-body h4 { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+        .ref-body p { font-size: 13px; color: var(--text-dim); }
+
+        /* === PROZESS === */
+        #prozess { background: var(--bg-warm); }
+        .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; counter-reset: step; }
+        .step {
+            position: relative; padding: 32px 24px;
+            background: var(--surface); border-radius: var(--radius);
+            border: 1px solid var(--border-light); text-align: center;
+            transition: all .3s; counter-increment: step;
+        }
+        .step:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+        .step::before {
+            content: counter(step); display: flex; align-items: center; justify-content: center;
+            width: 44px; height: 44px; border-radius: 50%;
+            background: var(--gold-soft); border: 2px solid var(--gold);
+            color: var(--gold); font-family: var(--font-h); font-weight: 700;
+            font-size: 18px; margin: 0 auto 20px;
+        }
+        .step h4 { font-size: 16px; font-weight: 600; margin-bottom: 10px; font-family: var(--font-h); }
+        .step p { font-size: 13.5px; color: var(--text-muted); line-height: 1.6; }
+        .step-connector {
+            position: absolute; top: 54px; right: -16px;
+            color: var(--border); font-size: 18px; z-index: 2;
+        }
+
+        /* === BEWERTUNGEN === */
+        #bewertungen { background: var(--bg); }
+        .testimonial-wrap { max-width: 720px; margin: 0 auto; text-align: center; position: relative; }
+        .testimonial-card {
+            display: none; animation: fadeUp .4s ease;
+        }
+        .testimonial-card.active { display: block; }
+        .testimonial-stars { color: var(--gold); font-size: 20px; margin-bottom: 20px; letter-spacing: 4px; }
+        .testimonial-text {
+            font-size: clamp(17px, 2.2vw, 21px); font-weight: 400;
+            line-height: 1.65; color: var(--text); font-style: italic;
+            font-family: var(--font-h); margin-bottom: 24px;
+        }
+        .testimonial-author { font-size: 14px; color: var(--text-dim); font-weight: 500; }
+        .testimonial-nav {
+            display: flex; justify-content: center; gap: 10px; margin-top: 32px;
+        }
+        .testimonial-dot {
+            width: 10px; height: 10px; border-radius: 50%;
+            background: var(--border); border: none; cursor: pointer;
+            transition: all .3s; padding: 0;
+        }
+        .testimonial-dot.active { background: var(--green); transform: scale(1.2); }
+        .google-badge {
+            display: inline-flex; align-items: center; gap: 8px;
+            margin-top: 28px; font-size: 13px; color: var(--text-dim);
+            font-weight: 500;
+        }
+        .google-badge i { width: 18px; height: 18px; color: var(--green); }
+
+        /* === ÜBER UNS === */
+        #ueber { background: var(--bg-warm); }
+        .ueber-grid {
+            display: grid; grid-template-columns: 1fr 1.2fr; gap: 60px; align-items: center;
+        }
+        .ueber-img { border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 3/4; }
+        .ueber-img img { width: 100%; height: 100%; object-fit: cover; }
+        .ueber-story { font-size: 16px; color: var(--text-muted); line-height: 1.75; margin: 20px 0; }
+        .ueber-values {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 28px;
+        }
+        .value-item {
+            display: flex; gap: 12px; align-items: flex-start;
+            padding: 16px; background: var(--surface);
+            border-radius: var(--radius); border: 1px solid var(--border-light);
+        }
+        .value-item i { color: var(--green); width: 20px; height: 20px; flex-shrink: 0; margin-top: 2px; }
+        .value-item div {}
+        .value-item strong { font-size: 14px; display: block; margin-bottom: 2px; }
+        .value-item span { font-size: 12.5px; color: var(--text-dim); }
+
+        /* === KONTAKT === */
+        #kontakt { background: var(--bg); position: relative; }
+        .kontakt-grid {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: flex-start;
+        }
+        .kontakt-info h2 { margin-bottom: 16px; }
+        .kontakt-channels { margin-top: 32px; }
+        .channel {
+            display: flex; gap: 16px; align-items: center;
+            padding: 16px 0; border-bottom: 1px solid var(--border-light);
+        }
+        .channel:last-child { border: none; }
+        .channel-icon {
+            width: 44px; height: 44px; border-radius: 10px;
+            background: rgba(45,122,58,.06); display: flex;
+            align-items: center; justify-content: center; flex-shrink: 0;
+        }
+        .channel-icon i { color: var(--green); width: 20px; height: 20px; }
+        .channel-label { font-size: 12px; color: var(--text-dim); font-weight: 500; }
+        .channel-value { font-size: 15px; font-weight: 500; color: var(--text); }
+        .channel-value a { color: var(--text); }
+
+        .form-card {
+            background: var(--surface); border-radius: var(--radius-lg);
+            padding: 36px; box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-light);
+        }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+        .form-group { margin-bottom: 14px; }
+        .form-group label { display: block; font-size: 13px; font-weight: 500; margin-bottom: 6px; color: var(--text); }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%; padding: 12px 16px; border-radius: 10px;
+            border: 1px solid var(--border); background: var(--bg);
+            font-family: var(--font-b); font-size: 16px;
+            color: var(--text); transition: border-color .2s;
+            outline: none;
+        }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            border-color: var(--green); box-shadow: 0 0 0 3px rgba(45,122,58,.08);
+        }
+        .form-group textarea { resize: vertical; min-height: 100px; }
+        .form-trust {
+            display: flex; gap: 20px; margin-top: 16px; flex-wrap: wrap;
+        }
+        .form-trust span {
+            display: flex; gap: 6px; align-items: center;
+            font-size: 12px; color: var(--text-dim);
+        }
+        .form-trust i { width: 14px; height: 14px; color: var(--green); }
+        .form-success {
+            display: none; text-align: center; padding: 40px 20px;
+        }
+        .form-success.show { display: block; }
+        .form-success i { color: var(--green); width: 48px; height: 48px; margin: 0 auto 16px; }
+        .form-success h3 { margin-bottom: 8px; }
+
+        /* === FOOTER === */
+        footer {
+            background: #1A1E14; color: rgba(255,255,255,.7);
+            padding: 60px 0 28px;
+        }
+        .footer-top {
+            display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 48px;
+            padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,.08);
+        }
+        .footer-brand .logo-name { color: #fff; }
+        .footer-desc { font-size: 13.5px; line-height: 1.65; margin-top: 14px; color: rgba(255,255,255,.5); }
+        footer h4 {
+            font-family: var(--font-h); font-size: 14px; font-weight: 600;
+            color: #fff; margin-bottom: 16px;
+        }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 8px; }
+        .footer-links a { color: rgba(255,255,255,.5); font-size: 13.5px; transition: color .2s; }
+        .footer-links a:hover { color: var(--gold); }
+        .footer-bottom {
+            display: flex; justify-content: space-between; align-items: center;
+            padding-top: 24px; font-size: 12px; color: rgba(255,255,255,.3);
+            flex-wrap: wrap; gap: 12px;
+        }
+        .footer-legal { display: flex; gap: 16px; }
+        .footer-legal a { color: rgba(255,255,255,.3); font-size: 12px; }
+        .footer-legal a:hover { color: rgba(255,255,255,.6); }
+
+        /* === IMPRESSUM / DATENSCHUTZ OVERLAY === */
+        .legal-overlay {
+            display: none; position: fixed; inset: 0; z-index: 10000;
+            background: rgba(0,0,0,.5); backdrop-filter: blur(4px);
+            justify-content: center; align-items: flex-start;
+            padding: 60px 24px; overflow-y: auto;
+        }
+        .legal-overlay.show { display: flex; }
+        .legal-card {
+            background: var(--surface); border-radius: var(--radius-lg);
+            padding: 48px; max-width: 720px; width: 100%;
+            position: relative; max-height: 85vh; overflow-y: auto;
+        }
+        .legal-close {
+            position: sticky; top: 0; float: right;
+            width: 36px; height: 36px; border-radius: 50%;
+            background: var(--surface-alt); border: none; cursor: pointer;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 18px; color: var(--text-muted); z-index: 2;
+        }
+        .legal-card h2 { font-size: 24px; margin-bottom: 24px; }
+        .legal-card h3 { font-size: 18px; margin: 24px 0 12px; }
+        .legal-card p { margin-bottom: 12px; font-size: 14px; color: var(--text-muted); line-height: 1.7; }
+
+        /* === COOKIE BANNER === */
+        .cookie-banner {
+            display: none; position: fixed; bottom: 24px; left: 24px; right: 24px;
+            z-index: 9000; background: var(--surface); border-radius: var(--radius);
+            padding: 20px 28px; box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border); max-width: 520px;
+        }
+        .cookie-banner.show { display: block; }
+        .cookie-banner p { font-size: 13px; color: var(--text-muted); margin-bottom: 14px; line-height: 1.6; }
+        .cookie-btns { display: flex; gap: 10px; }
+        .cookie-btn {
+            padding: 8px 20px; border-radius: 100px; font-size: 13px;
+            font-weight: 600; cursor: pointer; border: none;
+            font-family: var(--font-b); transition: all .2s;
+        }
+        .cookie-accept { background: var(--green); color: #fff; }
+        .cookie-decline { background: var(--surface-alt); color: var(--text-muted); }
+
+        /* === WHATSAPP FLOAT === */
+        .wa-float {
+            position: fixed; bottom: 28px; right: 28px; z-index: 8000;
+            width: 56px; height: 56px; border-radius: 50%;
+            background: #25D366; color: #fff;
+            display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 4px 16px rgba(37,211,102,.35);
+            transition: all .3s; text-decoration: none;
+        }
+        .wa-float:hover { transform: scale(1.1); box-shadow: 0 6px 24px rgba(37,211,102,.4); }
+        .wa-float i { width: 28px; height: 28px; }
+
+        /* === SCROLL REVEAL === */
+        .reveal {
+            opacity: 0; transform: translateY(28px);
+            transition: opacity .7s ease, transform .7s ease;
+        }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+        .reveal-delay-1 { transition-delay: .1s; }
+        .reveal-delay-2 { transition-delay: .2s; }
+        .reveal-delay-3 { transition-delay: .3s; }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* === RESPONSIVE === */
+        @media (max-width: 900px) {
+            section { padding: 64px 0; }
+            .wrap { padding: 0 20px; }
+            .header-inner { height: 64px; }
+            nav { display: none; }
+            .menu-toggle { display: block; }
+            nav.open {
+                display: flex; flex-direction: column;
+                position: absolute; top: 64px; left: 0; right: 0;
+                background: var(--surface); padding: 24px;
+                border-bottom: 1px solid var(--border);
+                box-shadow: var(--shadow-md); gap: 16px;
+            }
+            .hero-grid, .problem-grid, .tab-content.active, .ueber-grid, .kontakt-grid {
+                grid-template-columns: 1fr; gap: 32px;
+            }
+            #hero { padding: 110px 0 60px; display: block; }
+            .hero-visual { order: -1; }
+            .hero-float-card { bottom: -10px; left: 10px; }
+            .counter-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+            .ref-grid { grid-template-columns: 1fr 1fr; }
+            .steps { grid-template-columns: 1fr 1fr; }
+            .step-connector { display: none; }
+            .leistung-tabs { gap: 6px; }
+            .tab-btn { padding: 8px 16px; font-size: 13px; }
+            .footer-top { grid-template-columns: 1fr; }
+            .form-row { grid-template-columns: 1fr; }
+            .ueber-values { grid-template-columns: 1fr; }
+            .ueber-img { max-height: 360px; aspect-ratio: auto; }
+            .rechner-card { padding: 28px 20px; }
+            .result-grid { grid-template-columns: 1fr; gap: 16px; }
+            .hero-btns .btn { width: 100%; justify-content: center; }
+        }
+        @media (max-width: 600px) {
+            .ref-grid { grid-template-columns: 1fr; }
+            .steps { grid-template-columns: 1fr; }
+            .counter-grid { grid-template-columns: 1fr 1fr; }
+            .hero-float-card { position: relative; bottom: auto; left: auto; margin-top: 16px; }
+            .logo-name { font-size: 16px; }
+            .logo svg { width: 32px; height: 32px; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Scroll Progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Header -->
+<header id="header">
+    <div class="header-inner">
+        <a href="#hero" class="logo">
+            <svg viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="19" cy="19" r="7.5" fill="#E8A020"/>
+                <circle cx="19" cy="19" r="6" fill="#F5C04A"/>
+                <g stroke="#E8A020" stroke-width="2.5" stroke-linecap="round">
+                    <line x1="19" y1="2" x2="19" y2="8"/>
+                    <line x1="19" y1="30" x2="19" y2="36"/>
+                    <line x1="2" y1="19" x2="8" y2="19"/>
+                    <line x1="30" y1="19" x2="36" y2="19"/>
+                    <line x1="6.98" y1="6.98" x2="11.24" y2="11.24"/>
+                    <line x1="26.76" y1="26.76" x2="31.02" y2="31.02"/>
+                    <line x1="6.98" y1="31.02" x2="11.24" y2="26.76"/>
+                    <line x1="26.76" y1="11.24" x2="31.02" y2="6.98"/>
+                </g>
+                <g stroke="#2D7A3A" stroke-width="1.2" stroke-linecap="round" opacity=".4">
+                    <line x1="19" y1="5" x2="19" y2="9"/>
+                    <line x1="19" y1="29" x2="19" y2="33"/>
+                    <line x1="5" y1="19" x2="9" y2="19"/>
+                    <line x1="29" y1="19" x2="33" y2="19"/>
+                </g>
+            </svg>
+            <div class="logo-text">
+                <div class="logo-name">Sensen <span>Solar</span></div>
+                <div class="logo-tagline">Photovoltaik · Speicher · Wallbox</div>
+            </div>
+        </a>
+        <nav id="mainNav">
+            <a href="#leistungen">Leistungen</a>
+            <a href="#rechner">Einspar-Rechner</a>
+            <a href="#referenzen">Referenzen</a>
+            <a href="#ueber">Über uns</a>
+            <a href="#kontakt" class="nav-cta">Beratung anfragen</a>
+        </nav>
+        <button class="menu-toggle" onclick="document.getElementById('mainNav').classList.toggle('open')" aria-label="Menü">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- HERO -->
+<section id="hero">
+    <div class="wrap">
+        <div class="hero-grid">
+            <div class="hero-content reveal">
+                <div class="hero-badge">
+                    <i data-lucide="award"></i>
+                    Top 10 Solarteur Aachen · 100+ Google-Bewertungen
+                </div>
+                <h1 class="hero-title">
+                    Stromkosten senken. <span class="accent">Unabhängigkeit</span> gewinnen.
+                </h1>
+                <p class="hero-sub">
+                    Ihre schlüsselfertige Photovoltaikanlage — von der Beratung bis zur Wartung. Alles aus einer Hand, seit 2015 in Aachen.
+                </p>
+                <div class="hero-btns">
+                    <a href="#kontakt" class="btn btn-primary">Kostenlose Beratung anfragen</a>
+                    <a href="#rechner" class="btn btn-secondary">Ersparnis berechnen</a>
+                </div>
+                <div class="hero-trust">
+                    <span class="trust-item"><i data-lucide="shield-check"></i> Festpreisgarantie</span>
+                    <span class="trust-item"><i data-lucide="clock"></i> Antwort in 24h</span>
+                    <span class="trust-item"><i data-lucide="leaf"></i> 0% MwSt. möglich</span>
+                </div>
+            </div>
+            <div class="hero-visual reveal reveal-delay-1">
+                <div class="hero-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80" alt="Solaranlage auf einem Einfamilienhaus in der Region Aachen" loading="eager">
+                </div>
+                <div class="hero-float-card">
+                    <div class="float-icon"><i data-lucide="trending-down"></i></div>
+                    <div>
+                        <div class="float-label">Stromkosten sparen</div>
+                        <div class="float-value">bis zu 70%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- COUNTER BAND -->
+<div class="counter-band">
+    <div class="wrap">
+        <div class="counter-grid">
+            <div class="counter-item reveal">
+                <div class="counter-num"><span class="count" data-target="10">0</span><span class="counter-suffix">+</span></div>
+                <div class="counter-label">Jahre Erfahrung</div>
+            </div>
+            <div class="counter-item reveal reveal-delay-1">
+                <div class="counter-num"><span class="count" data-target="500">0</span><span class="counter-suffix">+</span></div>
+                <div class="counter-label">kWp installiert</div>
+            </div>
+            <div class="counter-item reveal reveal-delay-2">
+                <div class="counter-num"><span class="count" data-target="100">0</span><span class="counter-suffix">+</span></div>
+                <div class="counter-label">zufriedene Kunden</div>
+            </div>
+            <div class="counter-item reveal reveal-delay-3">
+                <div class="counter-num"><span class="count" data-target="4">0</span><span class="counter-suffix">,9 ★</span></div>
+                <div class="counter-label">Google-Bewertung</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- PROBLEM -->
+<section id="problem">
+    <div class="wrap">
+        <div class="problem-grid">
+            <div class="problem-visual reveal">
+                <div class="meter-card">
+                    <p class="label" style="margin-bottom: 4px;">Ihre Stromrechnung</p>
+                    <h3 style="font-size: 20px;">Strompreisentwicklung seit 2015</h3>
+                    <div class="meter-bar-wrap">
+                        <div class="meter-bar" id="meterBar"></div>
+                    </div>
+                    <div class="meter-labels">
+                        <span>28 ct/kWh (2015)</span>
+                        <span style="color: #E05A3A; font-weight: 600;">42+ ct/kWh (2025)</span>
+                    </div>
+                    <p style="font-size: 13px; color: var(--text-dim); margin-top: 16px; text-align: center;">
+                        +50% Anstieg in 10 Jahren — Tendenz steigend
+                    </p>
+                </div>
+            </div>
+            <div class="reveal reveal-delay-1">
+                <p class="label">Das Problem</p>
+                <h2 style="margin: 12px 0 16px;">Jeden Monat zahlen Sie mehr. Für Strom, den Ihr Dach umsonst produzieren könnte.</h2>
+                <p class="sub" style="max-width: 100%;">Während Energiekonzerne die Preise diktieren, liegt die Lösung direkt über Ihnen — auf Ihrem Dach.</p>
+                <ul class="problem-list">
+                    <li>
+                        <div class="icon-wrap"><i data-lucide="trending-up"></i></div>
+                        <span>Strompreise steigen seit Jahren — ohne Ende in Sicht</span>
+                    </li>
+                    <li>
+                        <div class="icon-wrap"><i data-lucide="battery-low"></i></div>
+                        <span>Ohne Speicher verschenken Sie teuren Strom ans Netz</span>
+                    </li>
+                    <li>
+                        <div class="icon-wrap"><i data-lucide="car"></i></div>
+                        <span>E-Auto laden an der Ladesäule kostet bis zu 79 ct/kWh</span>
+                    </li>
+                    <li>
+                        <div class="icon-wrap"><i data-lucide="help-circle"></i></div>
+                        <span>Fördermittel und Fristen überfordern — wer behält den Überblick?</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- LEISTUNGEN -->
+<section id="leistungen">
+    <div class="wrap">
+        <div class="section-header reveal">
+            <p class="label">Die Lösung</p>
+            <h2>Ihr Komplettsystem — Alles aus einer Hand</h2>
+            <p class="sub">Von der ersten Beratung bis zum laufenden Monitoring. Wir kümmern uns um alles.</p>
+        </div>
+        <div class="leistung-tabs reveal">
+            <button class="tab-btn active" data-tab="pv">Solaranlage</button>
+            <button class="tab-btn" data-tab="speicher">Stromspeicher</button>
+            <button class="tab-btn" data-tab="wallbox">Wallbox</button>
+            <button class="tab-btn" data-tab="dynamisch">Smarte Tarife</button>
+            <button class="tab-btn" data-tab="wartung">Wartung</button>
+        </div>
+        <div class="tab-content active" id="tab-pv">
+            <div class="tab-text">
+                <h3>Photovoltaikanlage — Ihr eigenes Kraftwerk</h3>
+                <p>Hochwertige Module von Trina Solar, Hyundai und Luxor — individuell geplant für maximalen Ertrag auf Ihrem Dach. Auch bei Verschattung holen wir mit Leistungsoptimierern das Maximum heraus.</p>
+                <ul class="tab-features">
+                    <li><i data-lucide="check"></i> Individuelle Dachplanung vor Ort</li>
+                    <li><i data-lucide="check"></i> Premium-Module namhafter Hersteller</li>
+                    <li><i data-lucide="check"></i> Leistungsoptimierer bei Verschattung</li>
+                    <li><i data-lucide="check"></i> 0% MwSt. für Anlagen bis 30 kWp</li>
+                    <li><i data-lucide="check"></i> Schlüsselfertige Installation</li>
+                </ul>
+                <a href="#kontakt" class="btn btn-primary" style="margin-top: 20px;">Angebot anfordern</a>
+            </div>
+            <div class="tab-img">
+                <img src="https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=700&q=80" alt="Montage einer Photovoltaikanlage auf Hausdach" loading="lazy">
+            </div>
+        </div>
+        <div class="tab-content" id="tab-speicher">
+            <div class="tab-text">
+                <h3>Stromspeicher — Solarstrom rund um die Uhr</h3>
+                <p>Sagen Sie tschüss zu steigenden Strompreisen — auch nachts. Intelligente Speichersysteme sorgen dafür, dass kein Watt verloren geht. Herstellerunabhängig, immer an Ihre Anlage angepasst.</p>
+                <ul class="tab-features">
+                    <li><i data-lucide="check"></i> Bis zu 70% Eigenverbrauch</li>
+                    <li><i data-lucide="check"></i> Herstellerunabhängige Beratung</li>
+                    <li><i data-lucide="check"></i> Kompatibel mit dynamischen Tarifen</li>
+                    <li><i data-lucide="check"></i> Förderfähig in vielen Regionen</li>
+                </ul>
+                <a href="#kontakt" class="btn btn-primary" style="margin-top: 20px;">Speicher anfragen</a>
+            </div>
+            <div class="tab-img">
+                <img src="https://images.unsplash.com/photo-1594818379496-da1e345b0ded?w=700&q=80" alt="Moderner Stromspeicher in einem Hauswirtschaftsraum" loading="lazy">
+            </div>
+        </div>
+        <div class="tab-content" id="tab-wallbox">
+            <div class="tab-text">
+                <h3>Wallbox — Laden mit eigenem Sonnenstrom</h3>
+                <p>Ihr E-Auto mit Solarstrom laden — schneller und günstiger als jede öffentliche Ladesäule. Mit Überschussladen nutzen Sie automatisch den Strom, den Ihre Anlage gerade produziert.</p>
+                <ul class="tab-features">
+                    <li><i data-lucide="check"></i> Schnelleres Laden als Haushaltssteckdose</li>
+                    <li><i data-lucide="check"></i> Überschussladen mit PV-Anlage</li>
+                    <li><i data-lucide="check"></i> Dynamische Tarifsteuerung möglich</li>
+                    <li><i data-lucide="check"></i> Erhöhte Sicherheit gegenüber Steckdose</li>
+                </ul>
+                <a href="#kontakt" class="btn btn-primary" style="margin-top: 20px;">Wallbox anfragen</a>
+            </div>
+            <div class="tab-img">
+                <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=700&q=80" alt="Wallbox Ladestation für Elektroauto" loading="lazy">
+            </div>
+        </div>
+        <div class="tab-content" id="tab-dynamisch">
+            <div class="tab-text">
+                <h3>Dynamische Tarife — Intelligent Strom kaufen</h3>
+                <p>Seit 2025 bieten alle Anbieter dynamische Tarife. In Kombination mit Speicher und intelligentem Energiemanagement nutzen Sie automatisch immer die günstigste Stromquelle — Netz oder Dach.</p>
+                <ul class="tab-features">
+                    <li><i data-lucide="check"></i> Automatische Tarifoptimierung</li>
+                    <li><i data-lucide="check"></i> Speicher lädt bei Niedrigpreisen</li>
+                    <li><i data-lucide="check"></i> App-Übersicht in Echtzeit</li>
+                    <li><i data-lucide="check"></i> Maximale Einsparungen ohne Aufwand</li>
+                </ul>
+                <a href="#kontakt" class="btn btn-primary" style="margin-top: 20px;">Jetzt beraten lassen</a>
+            </div>
+            <div class="tab-img">
+                <img src="https://images.unsplash.com/photo-1611348586804-61bf6c080437?w=700&q=80" alt="Smartphone App für Energiemanagement" loading="lazy">
+            </div>
+        </div>
+        <div class="tab-content" id="tab-wartung">
+            <div class="tab-text">
+                <h3>Wartung & Service — Damit es so bleibt</h3>
+                <p>Eine Solaranlage ist eine Investition für Jahrzehnte. Regelmäßige Wartung sichert maximalen Ertrag, erkennt Defekte frühzeitig und hält Versicherungsansprüche aufrecht.</p>
+                <ul class="tab-features">
+                    <li><i data-lucide="check"></i> Sichtprüfung aller Komponenten</li>
+                    <li><i data-lucide="check"></i> Professionelle Modulreinigung</li>
+                    <li><i data-lucide="check"></i> Erkennung von Marderbiss-Schäden</li>
+                    <li><i data-lucide="check"></i> Leistungsprotokoll für Versicherung</li>
+                </ul>
+                <a href="#kontakt" class="btn btn-primary" style="margin-top: 20px;">Wartung anfragen</a>
+            </div>
+            <div class="tab-img">
+                <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=700&q=80" alt="Wartungstechniker prüft Solarmodule auf einem Dach" loading="lazy">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EINSPAR-RECHNER -->
+<section id="rechner">
+    <div class="wrap">
+        <div class="section-header reveal">
+            <p class="label">Signature Feature</p>
+            <h2>Was spart Ihre Solaranlage?</h2>
+            <p class="sub">Bewegen Sie die Regler und sehen Sie in Echtzeit, wie viel Sie mit Solarenergie sparen können.</p>
+        </div>
+        <div class="rechner-card reveal">
+            <div class="rechner-row">
+                <div class="rechner-label">
+                    <span>Jährlicher Stromverbrauch</span>
+                    <span class="value" id="verbrauchVal">4.000 kWh</span>
+                </div>
+                <input type="range" id="verbrauch" min="2000" max="12000" value="4000" step="500">
+            </div>
+            <div class="rechner-row">
+                <div class="rechner-label">
+                    <span>Verfügbare Dachfläche</span>
+                    <span class="value" id="flaecheVal">40 m²</span>
+                </div>
+                <input type="range" id="flaeche" min="15" max="120" value="40" step="5">
+            </div>
+            <div class="rechner-row" style="margin-bottom: 0;">
+                <div class="rechner-label">
+                    <span>Aktueller Strompreis</span>
+                    <span class="value" id="preisVal">38 ct/kWh</span>
+                </div>
+                <input type="range" id="preis" min="28" max="55" value="38" step="1">
+            </div>
+            <div class="rechner-result" style="margin-top: 32px;">
+                <div class="result-grid">
+                    <div class="result-item">
+                        <div class="result-num" id="resultAnlage">6,8</div>
+                        <div class="result-unit">kWp Anlage</div>
+                        <div class="result-label">Empfohlene Größe</div>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-num" id="resultErsparnis">1.064</div>
+                        <div class="result-unit">€ / Jahr</div>
+                        <div class="result-label">Geschätzte Ersparnis</div>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-num" id="resultCO2">2,8</div>
+                        <div class="result-unit">Tonnen / Jahr</div>
+                        <div class="result-label">CO₂ eingespart</div>
+                    </div>
+                </div>
+                <a href="#kontakt" class="btn btn-gold">Jetzt individuelle Beratung starten</a>
+            </div>
+            <p class="rechner-note">* Richtwerte basierend auf Durchschnittswerten für die Region Aachen. Ihre tatsächliche Ersparnis kann je nach Dachausrichtung, Verschattung und Verbrauchsprofil abweichen.</p>
+        </div>
+    </div>
+</section>
+
+<!-- REFERENZEN -->
+<section id="referenzen">
+    <div class="wrap">
+        <div class="section-header reveal">
+            <p class="label">Beweise</p>
+            <h2>Realisierte Projekte</h2>
+            <p class="sub">Jede Anlage ist individuell geplant. Hier ein Auszug unserer Referenzen.</p>
+        </div>
+        <div class="ref-grid">
+            <div class="ref-card reveal">
+                <div class="ref-img">
+                    <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=500&q=75" alt="Solaranlage Einfamilienhaus 23,76 kWp" loading="lazy">
+                    <span class="ref-badge">23,76 kWp</span>
+                </div>
+                <div class="ref-body">
+                    <h4>Trina Solar Vertex S+</h4>
+                    <p>Doppelglas · N-Typ i-TOPCon · 440 WP</p>
+                </div>
+            </div>
+            <div class="ref-card reveal reveal-delay-1">
+                <div class="ref-img">
+                    <img src="https://images.unsplash.com/photo-1545209463-e2825498a6ea?w=500&q=75" alt="Solaranlage Gewerbe 69,96 kWp" loading="lazy">
+                    <span class="ref-badge">69,96 kWp</span>
+                </div>
+                <div class="ref-body">
+                    <h4>Spezialkonstruktion auf T-Trägern</h4>
+                    <p>Trina Solar · Gewerbehalle · individuelle Lösung</p>
+                </div>
+            </div>
+            <div class="ref-card reveal reveal-delay-2">
+                <div class="ref-img">
+                    <img src="https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?w=500&q=75" alt="Solaranlage Großanlage 98,6 kWp" loading="lazy">
+                    <span class="ref-badge">98,6 kWp</span>
+                </div>
+                <div class="ref-body">
+                    <h4>Trina Solar Vertex S</h4>
+                    <p>Großanlage · 425 WP Module · industrielle Nutzung</p>
+                </div>
+            </div>
+            <div class="ref-card reveal">
+                <div class="ref-img">
+                    <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?w=500&q=75" alt="Solaranlage mit Fenecon Speicher 16,34 kWp" loading="lazy">
+                    <span class="ref-badge">16,34 kWp</span>
+                </div>
+                <div class="ref-body">
+                    <h4>Luxor ECO Line + Fenecon Speicher</h4>
+                    <p>N-Type HJT · Glas-Glas Bifazial · 430 WP</p>
+                </div>
+            </div>
+            <div class="ref-card reveal reveal-delay-1">
+                <div class="ref-img">
+                    <img src="https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=500&q=75" alt="Solaranlage Hyundai Fullblack 12,6 kWp" loading="lazy">
+                    <span class="ref-badge">12,6 kWp</span>
+                </div>
+                <div class="ref-body">
+                    <h4>Hyundai Solar Fullblack</h4>
+                    <p>435 WP · elegante schwarze Optik</p>
+                </div>
+            </div>
+            <div class="ref-card reveal reveal-delay-2">
+                <div class="ref-img">
+                    <img src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=500&q=75" alt="Solaranlage Einfamilienhaus 12,3 kWp" loading="lazy">
+                    <span class="ref-badge">12,3 kWp</span>
+                </div>
+                <div class="ref-body">
+                    <h4>Trina Solar Vertex S+</h4>
+                    <p>Doppelglas · 410 WP · Privathaus</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROZESS -->
+<section id="prozess">
+    <div class="wrap">
+        <div class="section-header reveal">
+            <p class="label">Ihr Weg</p>
+            <h2>In 4 Schritten zur eigenen Solaranlage</h2>
+            <p class="sub">Wir übernehmen die komplette Abwicklung — Sie lehnen sich zurück.</p>
+        </div>
+        <div class="steps">
+            <div class="step reveal">
+                <h4>Kostenlose Beratung</h4>
+                <p>Wir kommen zu Ihnen, analysieren Ihr Dach und Ihren Verbrauch. Kostenlos und unverbindlich.</p>
+                <span class="step-connector">→</span>
+            </div>
+            <div class="step reveal reveal-delay-1">
+                <h4>Individuelle Planung</h4>
+                <p>Komponenten, Fördermittel, Anschluss — wir planen alles bis ins Detail. Festpreis inklusive.</p>
+                <span class="step-connector">→</span>
+            </div>
+            <div class="step reveal reveal-delay-2">
+                <h4>Montage & Installation</h4>
+                <p>Unser Fachteam installiert Ihre Anlage. Schlüsselfertig, sauber, termingerecht.</p>
+                <span class="step-connector">→</span>
+            </div>
+            <div class="step reveal reveal-delay-3">
+                <h4>Monitoring & Betreuung</h4>
+                <p>Per App behalten Sie den Überblick. Wir stehen Ihnen auch nach der Installation zur Seite.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BEWERTUNGEN -->
+<section id="bewertungen">
+    <div class="wrap">
+        <div class="section-header reveal">
+            <p class="label">Kundenstimmen</p>
+            <h2>Was unsere Kunden sagen</h2>
+        </div>
+        <div class="testimonial-wrap reveal">
+            <div class="testimonial-card active">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">„Die Firma Sensen kümmert sich wirklich um alles — von der Beratung über die Installation bis zur Fördergeldbeantragung. Und das zuverlässig. Meine absolute Empfehlung!"</p>
+                <p class="testimonial-author">— Google-Bewertung, verifizierter Kunde</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">„Wir sind mehr als zufrieden, wir sind richtig happy! Herr und Frau Sensen hatten in allen Abschnitten von Planung, Aufbau und Anschluss Kompetenz und Freundlichkeit an unserer Seite."</p>
+                <p class="testimonial-author">— Google-Bewertung, verifizierter Kunde</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">„Klare Ansagen des kompetenten Firmenchefs Herr Sensen, alle Terminabsprachen eingehalten, und das Ergebnis: funktional und optisch sehr gut umgesetzt. Erstklassige Kommunikation."</p>
+                <p class="testimonial-author">— Google-Bewertung, verifizierter Kunde</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">„Vom ersten Gespräch bis zur Installation perfekt betreut. Fragen wurden absolut perfekt und freundlich beantwortet. Die Abwicklung von Förderungen und Genehmigungen — alles einfach perfekt."</p>
+                <p class="testimonial-author">— Google-Bewertung, verifizierter Kunde</p>
+            </div>
+            <div class="testimonial-nav">
+                <button class="testimonial-dot active" data-index="0"></button>
+                <button class="testimonial-dot" data-index="1"></button>
+                <button class="testimonial-dot" data-index="2"></button>
+                <button class="testimonial-dot" data-index="3"></button>
+            </div>
+            <div class="google-badge">
+                <i data-lucide="badge-check"></i>
+                Zertifizierte Google-Bewertungen · 4,9 von 5 Sternen
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ÜBER UNS -->
+<section id="ueber">
+    <div class="wrap">
+        <div class="ueber-grid">
+            <div class="ueber-img reveal">
+                <img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232?w=600&q=80" alt="Photovoltaik-Fachmann bei der Arbeit" loading="lazy">
+            </div>
+            <div class="reveal reveal-delay-1">
+                <p class="label">Über uns</p>
+                <h2>Aus Überzeugung gegründet. Aus Erfahrung gewachsen.</h2>
+                <p class="ueber-story">
+                    2015 gründete Dirk Sensen das Unternehmen aus der festen Überzeugung, dass Solarenergie die wirksamste Lösung zur Bekämpfung des Klimawandels ist. Die Wurzeln liegen in der Fassadensanierung — jahrelange Arbeit mit energetischer Wärmedämmung legte den Grundstein für tiefes Verständnis von Energieeffizienz.
+                </p>
+                <p class="ueber-story">
+                    Heute steht Sensen Solar für schlüsselfertige Komplettsysteme in der Region Aachen. Was Kunden immer wieder hervorheben: Herr Sensen auf der Baustelle, Frau Sensen im Büro — ein Familienbetrieb, bei dem Sie keine Nummer sind.
+                </p>
+                <div class="ueber-values">
+                    <div class="value-item">
+                        <i data-lucide="handshake"></i>
+                        <div>
+                            <strong>Persönlich</strong>
+                            <span>Direkter Kontakt, keine Callcenter</span>
+                        </div>
+                    </div>
+                    <div class="value-item">
+                        <i data-lucide="shield-check"></i>
+                        <div>
+                            <strong>Zuverlässig</strong>
+                            <span>Termingerecht, sauber, wie versprochen</span>
+                        </div>
+                    </div>
+                    <div class="value-item">
+                        <i data-lucide="file-text"></i>
+                        <div>
+                            <strong>Komplett</strong>
+                            <span>Förderung, Netzbetreiber, Genehmigungen</span>
+                        </div>
+                    </div>
+                    <div class="value-item">
+                        <i data-lucide="settings"></i>
+                        <div>
+                            <strong>Langfristig</strong>
+                            <span>Wartung, Monitoring, immer erreichbar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA BAND -->
+<div style="background: var(--green); padding: 56px 0; text-align: center; position: relative; overflow: hidden;">
+    <div style="position: absolute; inset: 0; background: radial-gradient(circle at 30% 50%, rgba(232,160,32,.15) 0%, transparent 50%);"></div>
+    <div class="wrap" style="position: relative; z-index: 1;">
+        <h2 style="color: #fff; margin-bottom: 12px; font-size: clamp(24px, 3.5vw, 36px);">Bereit für Ihre eigene Solaranlage?</h2>
+        <p style="color: rgba(255,255,255,.75); font-size: 16px; margin-bottom: 28px;">Kostenlose Beratung vor Ort. Festpreis. Keine versteckten Kosten.</p>
+        <a href="#kontakt" class="btn btn-gold" style="font-size: 16px; padding: 16px 40px;">Jetzt Beratungstermin vereinbaren</a>
+    </div>
+</div>
+
+<!-- KONTAKT -->
+<section id="kontakt">
+    <div class="wrap">
+        <div class="section-header reveal">
+            <p class="label">Letzte Seite</p>
+            <h2>Hier endet die Website. Hier beginnt Ihre Energiewende.</h2>
+            <p class="sub">Schreiben Sie uns — wir melden uns innerhalb von 24 Stunden persönlich bei Ihnen.</p>
+        </div>
+        <div class="kontakt-grid">
+            <div class="kontakt-info reveal">
+                <h3>Direkt erreichen</h3>
+                <p style="color: var(--text-muted); margin-top: 8px;">Persönliche Beratung. Keine Warteschleife, kein Callcenter.</p>
+                <div class="kontakt-channels">
+                    <div class="channel">
+                        <div class="channel-icon"><i data-lucide="phone"></i></div>
+                        <div>
+                            <div class="channel-label">Telefon</div>
+                            <div class="channel-value"><a href="tel:+4924195786779">0241 — 957 867 79</a></div>
+                        </div>
+                    </div>
+                    <div class="channel">
+                        <div class="channel-icon"><i data-lucide="smartphone"></i></div>
+                        <div>
+                            <div class="channel-label">Mobil</div>
+                            <div class="channel-value"><a href="tel:+491774145999">0177 — 414 59 99</a></div>
+                        </div>
+                    </div>
+                    <div class="channel">
+                        <div class="channel-icon"><i data-lucide="mail"></i></div>
+                        <div>
+                            <div class="channel-label">E-Mail</div>
+                            <div class="channel-value"><a href="mailto:info@sensen-solar.de">info@sensen-solar.de</a></div>
+                        </div>
+                    </div>
+                    <div class="channel">
+                        <div class="channel-icon"><i data-lucide="map-pin"></i></div>
+                        <div>
+                            <div class="channel-label">Standort</div>
+                            <div class="channel-value">Schurzelter Mühle 85, 52074 Aachen</div>
+                        </div>
+                    </div>
+                    <div class="channel">
+                        <div class="channel-icon"><i data-lucide="clock"></i></div>
+                        <div>
+                            <div class="channel-label">Erreichbarkeit</div>
+                            <div class="channel-value">Mo — Fr, 08:00 — 17:00 Uhr</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="reveal reveal-delay-1">
+                <div class="form-card" id="formCard">
+                    <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="DEIN-WEB3FORMS-KEY">
+                        <input type="hidden" name="subject" value="Neue Anfrage über sensen-solar.de">
+                        <input type="hidden" name="from_name" value="Sensen Solar Website">
+                        <input type="checkbox" name="botcheck" style="display:none">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="vorname">Vorname</label>
+                                <input type="text" id="vorname" name="vorname" required placeholder="Max">
+                            </div>
+                            <div class="form-group">
+                                <label for="nachname">Nachname</label>
+                                <input type="text" id="nachname" name="nachname" required placeholder="Mustermann">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Mail</label>
+                            <input type="email" id="email" name="email" required placeholder="max@beispiel.de">
+                        </div>
+                        <div class="form-group">
+                            <label for="telefon">Telefon (optional)</label>
+                            <input type="tel" id="telefon" name="telefon" placeholder="0241 ...">
+                        </div>
+                        <div class="form-group">
+                            <label for="thema">Interesse an</label>
+                            <select id="thema" name="thema" required>
+                                <option value="" disabled selected>Bitte wählen</option>
+                                <option value="solaranlage">Solaranlage</option>
+                                <option value="speicher">Stromspeicher</option>
+                                <option value="wallbox">Wallbox</option>
+                                <option value="komplett">Komplettsystem</option>
+                                <option value="wartung">Wartung / Erweiterung</option>
+                                <option value="sonstiges">Sonstiges</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="nachricht">Nachricht (optional)</label>
+                            <textarea id="nachricht" name="nachricht" placeholder="Erzählen Sie uns kurz von Ihrem Projekt..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Kostenlose Beratung anfragen</button>
+                        <div class="form-trust">
+                            <span><i data-lucide="lock"></i> Daten SSL-verschlüsselt</span>
+                            <span><i data-lucide="clock"></i> Antwort in 24h</span>
+                            <span><i data-lucide="x-circle"></i> Kein Verkaufsdruck</span>
+                        </div>
+                    </form>
+                    <div class="form-success" id="formSuccess">
+                        <i data-lucide="check-circle"></i>
+                        <h3>Vielen Dank!</h3>
+                        <p style="color: var(--text-muted);">Wir haben Ihre Anfrage erhalten und melden uns innerhalb von 24 Stunden persönlich bei Ihnen.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="wrap">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="#hero" class="logo" style="margin-bottom: 4px;">
+                    <svg viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 32px; height: 32px;">
+                        <circle cx="19" cy="19" r="7.5" fill="#E8A020"/>
+                        <circle cx="19" cy="19" r="6" fill="#F5C04A"/>
+                        <g stroke="#E8A020" stroke-width="2.5" stroke-linecap="round">
+                            <line x1="19" y1="2" x2="19" y2="8"/>
+                            <line x1="19" y1="30" x2="19" y2="36"/>
+                            <line x1="2" y1="19" x2="8" y2="19"/>
+                            <line x1="30" y1="19" x2="36" y2="19"/>
+                            <line x1="6.98" y1="6.98" x2="11.24" y2="11.24"/>
+                            <line x1="26.76" y1="26.76" x2="31.02" y2="31.02"/>
+                            <line x1="6.98" y1="31.02" x2="11.24" y2="26.76"/>
+                            <line x1="26.76" y1="11.24" x2="31.02" y2="6.98"/>
+                        </g>
+                    </svg>
+                    <div class="logo-text">
+                        <div class="logo-name">Sensen <span>Solar</span></div>
+                    </div>
+                </a>
+                <p class="footer-desc">Ihr unabhängiger Photovoltaikpartner in Aachen. Fair. Nachhaltig. Seit 2015.</p>
+            </div>
+            <div>
+                <h4>Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="#leistungen">Leistungen</a></li>
+                    <li><a href="#rechner">Einspar-Rechner</a></li>
+                    <li><a href="#referenzen">Referenzen</a></li>
+                    <li><a href="#ueber">Über uns</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Kontakt</h4>
+                <ul class="footer-links">
+                    <li><a href="tel:+4924195786779">0241 — 957 867 79</a></li>
+                    <li><a href="mailto:info@sensen-solar.de">info@sensen-solar.de</a></li>
+                    <li><a href="https://wa.me/491774145999" target="_blank">WhatsApp</a></li>
+                    <li>Mo — Fr, 08:00 — 17:00</li>
+                    <li>Schurzelter Mühle 85, 52074 Aachen</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2025 Sensen Solar. Alle Rechte vorbehalten.</span>
+            <div class="footer-legal">
+                <a href="#" onclick="event.preventDefault();document.getElementById('impressum').classList.add('show')">Impressum</a>
+                <a href="#" onclick="event.preventDefault();document.getElementById('datenschutz').classList.add('show')">Datenschutz</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/491774145999" target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp">
+    <i data-lucide="message-circle"></i>
+</a>
+
+<!-- IMPRESSUM OVERLAY -->
+<div class="legal-overlay" id="impressum">
+    <div class="legal-card">
+        <button class="legal-close" onclick="document.getElementById('impressum').classList.remove('show')">✕</button>
+        <h2>Impressum</h2>
+        <h3>Angaben gemäß § 5 TMG</h3>
+        <p>Sensen Solar<br>Dirk Sensen<br>Schurzelter Mühle 85<br>52074 Aachen<br>Deutschland</p>
+        <h3>Kontakt</h3>
+        <p>Telefon: +49 241 95786779<br>Mobil: +49 177 4145999<br>E-Mail: info@sensen-solar.de</p>
+        <h3>Umsatzsteuer-ID</h3>
+        <p>Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: DE298839309</p>
+        <h3>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV</h3>
+        <p>Dirk Sensen<br>Schurzelter Mühle 85<br>52074 Aachen</p>
+        <h3>EU-Streitschlichtung</h3>
+        <p>Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener">https://ec.europa.eu/consumers/odr/</a>. Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+        <h3>Haftung für Inhalte</h3>
+        <p>Die Inhalte dieser Seite wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich.</p>
+        <h3>Bildmaterial</h3>
+        <p>Unter teilweiser Verwendung von Unsplash, Pexels. Referenz-Fotos © Dirk Sensen. Verwendung sämtlicher Inhalte nur nach vorheriger schriftlicher Genehmigung.</p>
+    </div>
+</div>
+
+<!-- DATENSCHUTZ OVERLAY -->
+<div class="legal-overlay" id="datenschutz">
+    <div class="legal-card">
+        <button class="legal-close" onclick="document.getElementById('datenschutz').classList.remove('show')">✕</button>
+        <h2>Datenschutzerklärung</h2>
+        <h3>1. Verantwortlicher</h3>
+        <p>Sensen Solar, Dirk Sensen, Schurzelter Mühle 85, 52074 Aachen. E-Mail: info@sensen-solar.de</p>
+        <h3>2. Hosting</h3>
+        <p>Diese Website wird bei einem deutschen Hosting-Anbieter gehostet. Es werden Logfiles gespeichert (IP, Zugriffszeit, Seite). Die Verarbeitung erfolgt zur Sicherung des Betriebs (Art. 6 Abs. 1 lit. f DSGVO).</p>
+        <h3>3. SSL-Verschlüsselung</h3>
+        <p>Diese Seite nutzt aus Sicherheitsgründen eine SSL-Verschlüsselung (HTTPS). Datenübertragungen sind dadurch vor dem Zugriff Dritter geschützt.</p>
+        <h3>4. Kontaktformular</h3>
+        <p>Über das Kontaktformular übermittelte Daten werden über Web3Forms (Drittanbieter) verarbeitet und per E-Mail an uns zugestellt. Es werden ausschließlich die von Ihnen eingegebenen Daten übertragen. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.</p>
+        <h3>5. Google Fonts</h3>
+        <p>Diese Website nutzt Google Fonts zur einheitlichen Darstellung von Schriftarten. Beim Aufruf der Seite wird eine Verbindung zu Google-Servern hergestellt. Anbieter: Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA.</p>
+        <h3>6. Lucide Icons</h3>
+        <p>Zur Darstellung von Icons wird die Bibliothek Lucide von unpkg.com geladen. Dabei kann eine Verbindung zu externen Servern hergestellt werden.</p>
+        <h3>7. Cookies</h3>
+        <p>Diese Website verwendet einen Cookie zur Speicherung Ihrer Cookie-Einwilligung (technisch notwendig). Bei Aktivierung von Google Ads werden zusätzliche Tracking-Cookies gesetzt — ausschließlich nach Ihrer Einwilligung. Sie können Cookies jederzeit in den Browser-Einstellungen löschen.</p>
+        <h3>8. Google Ads / Conversion Tracking</h3>
+        <p>Bei aktiver Einwilligung wird Google Ads Conversion Tracking eingesetzt, um den Erfolg unserer Werbeanzeigen zu messen. Anbieter: Google LLC. Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung).</p>
+        <h3>9. Ihre Rechte</h3>
+        <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Bei Beschwerden können Sie sich an die zuständige Aufsichtsbehörde wenden.</p>
+    </div>
+</div>
+
+<!-- COOKIE BANNER -->
+<div class="cookie-banner" id="cookieBanner">
+    <p>Wir verwenden Cookies, um Ihnen die beste Nutzungserfahrung zu bieten und unsere Werbemaßnahmen zu verbessern. Mehr dazu in unserer <a href="#" onclick="event.preventDefault();document.getElementById('datenschutz').classList.add('show')">Datenschutzerklärung</a>.</p>
+    <div class="cookie-btns">
+        <button class="cookie-btn cookie-accept" onclick="acceptCookies()">Akzeptieren</button>
+        <button class="cookie-btn cookie-decline" onclick="declineCookies()">Nur Notwendige</button>
+    </div>
+</div>
+
+<script>
+    // === SCROLL RESTORATION ===
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+
+    // === LUCIDE ICONS ===
+    lucide.createIcons();
+
+    // === SCROLL PROGRESS ===
+    window.addEventListener('scroll', () => {
+        const scrollTop = document.documentElement.scrollTop;
+        const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = (scrollTop / scrollHeight) * 100;
+        document.getElementById('scrollProgress').style.width = progress + '%';
+
+        // Header shadow
+        document.getElementById('header').classList.toggle('scrolled', scrollTop > 20);
+    });
+
+    // === SCROLL REVEAL ===
+    const revealElements = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.08 });
+    revealElements.forEach(el => observer.observe(el));
+
+    // === ANIMATED COUNTERS ===
+    const counterObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const el = entry.target;
+                const target = parseFloat(el.dataset.target);
+                const isDecimal = target < 10;
+                const duration = 1400;
+                const start = performance.now();
+
+                function update(now) {
+                    const elapsed = now - start;
+                    const progress = Math.min(elapsed / duration, 1);
+                    const eased = 1 - Math.pow(1 - progress, 3);
+                    const current = eased * target;
+                    el.textContent = isDecimal ? current.toFixed(0) : Math.floor(current).toLocaleString('de-DE');
+                    if (progress < 1) requestAnimationFrame(update);
+                }
+                requestAnimationFrame(update);
+                counterObserver.unobserve(el);
+            }
+        });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('.count').forEach(el => counterObserver.observe(el));
+
+    // === METER BAR ANIMATION ===
+    const meterObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                document.getElementById('meterBar').style.width = '78%';
+                meterObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.3 });
+    const meterEl = document.getElementById('meterBar');
+    if (meterEl) meterObserver.observe(meterEl);
+
+    // === TABS ===
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            btn.classList.add('active');
+            document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+        });
+    });
+
+    // === TESTIMONIAL SLIDER ===
+    const testimonials = document.querySelectorAll('.testimonial-card');
+    const dots = document.querySelectorAll('.testimonial-dot');
+    let currentTestimonial = 0;
+    let autoSlide;
+
+    function showTestimonial(index) {
+        testimonials.forEach(t => t.classList.remove('active'));
+        dots.forEach(d => d.classList.remove('active'));
+        testimonials[index].classList.add('active');
+        dots[index].classList.add('active');
+        currentTestimonial = index;
+    }
+
+    dots.forEach(dot => {
+        dot.addEventListener('click', () => {
+            clearInterval(autoSlide);
+            showTestimonial(parseInt(dot.dataset.index));
+            startAutoSlide();
+        });
+    });
+
+    function startAutoSlide() {
+        autoSlide = setInterval(() => {
+            showTestimonial((currentTestimonial + 1) % testimonials.length);
+        }, 5000);
+    }
+    startAutoSlide();
+
+    // === EINSPAR-RECHNER ===
+    const verbrauchSlider = document.getElementById('verbrauch');
+    const flaecheSlider = document.getElementById('flaeche');
+    const preisSlider = document.getElementById('preis');
+
+    function berechne() {
+        const verbrauch = parseInt(verbrauchSlider.value);
+        const flaeche = parseInt(flaecheSlider.value);
+        const preis = parseInt(preisSlider.value);
+
+        document.getElementById('verbrauchVal').textContent = verbrauch.toLocaleString('de-DE') + ' kWh';
+        document.getElementById('flaecheVal').textContent = flaeche + ' m²';
+        document.getElementById('preisVal').textContent = preis + ' ct/kWh';
+
+        // Calc: ~170 Wp/m², ~950 kWh/kWp Ertrag in Aachen
+        const kwp = Math.min((flaeche * 0.17), (verbrauch / 950 * 1.3));
+        const ertragJahr = kwp * 950;
+        const eigenverbrauch = Math.min(ertragJahr * 0.7, verbrauch * 0.7);
+        const einspeisungErtrag = (ertragJahr - eigenverbrauch) * 0.082;
+        const ersparnisJahr = (eigenverbrauch * preis / 100) + einspeisungErtrag;
+        const co2 = ertragJahr * 0.0004;
+
+        document.getElementById('resultAnlage').textContent = kwp.toFixed(1).replace('.', ',');
+        document.getElementById('resultErsparnis').textContent = Math.round(ersparnisJahr).toLocaleString('de-DE');
+        document.getElementById('resultCO2').textContent = co2.toFixed(1).replace('.', ',');
+    }
+
+    verbrauchSlider.addEventListener('input', berechne);
+    flaecheSlider.addEventListener('input', berechne);
+    preisSlider.addEventListener('input', berechne);
+    berechne();
+
+    // === FORM HANDLING ===
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const form = this;
+        const data = new FormData(form);
+
+        fetch(form.action, { method: 'POST', body: data })
+            .then(r => r.json())
+            .then(d => {
+                if (d.success) {
+                    form.style.display = 'none';
+                    document.getElementById('formSuccess').classList.add('show');
+                    lucide.createIcons();
+                    // Google Ads Conversion
+                    // if (typeof gtag !== 'undefined') gtag('event', 'conversion', { send_to: 'AW-XXXXXXXXXX/YYYYYY' });
+                }
+            })
+            .catch(() => { alert('Es gab einen Fehler. Bitte versuchen Sie es erneut oder rufen Sie uns direkt an.'); });
+    });
+
+    // === COOKIE BANNER ===
+    if (!localStorage.getItem('cookie_consent')) {
+        setTimeout(() => { document.getElementById('cookieBanner').classList.add('show'); }, 1500);
+    }
+    function acceptCookies() {
+        localStorage.setItem('cookie_consent', 'all');
+        document.getElementById('cookieBanner').classList.remove('show');
+        // Enable Google Ads tracking
+        // gtag('consent', 'update', { analytics_storage: 'granted', ad_storage: 'granted' });
+    }
+    function declineCookies() {
+        localStorage.setItem('cookie_consent', 'essential');
+        document.getElementById('cookieBanner').classList.remove('show');
+    }
+
+    // === LEGAL OVERLAY CLOSE ON BACKDROP ===
+    document.querySelectorAll('.legal-overlay').forEach(overlay => {
+        overlay.addEventListener('click', (e) => {
+            if (e.target === overlay) overlay.classList.remove('show');
+        });
+    });
+
+    // === MOBILE NAV CLOSE ON LINK ===
+    document.querySelectorAll('#mainNav a').forEach(link => {
+        link.addEventListener('click', () => {
+            document.getElementById('mainNav').classList.remove('open');
+        });
+    });
+</script>
+
+</body>
+</html>
